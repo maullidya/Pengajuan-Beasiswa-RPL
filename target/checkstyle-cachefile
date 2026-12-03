@@ -1,0 +1,4 @@
+#Thu Dec 03 23:28:10 WIB 2026
+configuration*?=7EB20E9B663BAA66C44CD91D683B8AF2FBD3164D
+module-resource*?\:checkstyle-suppressions.xml=A27A727C2816DAD6A83D4F3296D41373415CD529
+module-resource*?\:checkstyle-xpath-suppressions.xml=A0C280B4B40AE4698EC5511ECFEB7D84FDBCFDC
